@@ -44,6 +44,78 @@ exports.COLOR_THEMES = {
       'gradient-4': '#FFCC81',
     },
   },
+  ocean: {
+    colors: {
+      primary: '#0077B6',
+      'gradient-1': '#00B4D8',
+      'gradient-2': '#0077B6',
+      'gradient-3': '#90E0EF',
+      'gradient-4': '#023E8A',
+    },
+  },
+  sunset: {
+    colors: {
+      primary: '#FF6B35',
+      'gradient-1': '#FF6B35',
+      'gradient-2': '#F7C59F',
+      'gradient-3': '#EFEFD0',
+      'gradient-4': '#FF8C42',
+    },
+  },
+  midnight: {
+    colors: {
+      primary: '#6B5B95',
+      'gradient-1': '#6B5B95',
+      'gradient-2': '#2E294E',
+      'gradient-3': '#BE97C6',
+      'gradient-4': '#8874A3',
+    },
+  },
+  forest: {
+    colors: {
+      primary: '#2D6A4F',
+      'gradient-1': '#40916C',
+      'gradient-2': '#1B4332',
+      'gradient-3': '#95D5B2',
+      'gradient-4': '#52B788',
+    },
+  },
+  coral: {
+    colors: {
+      primary: '#FF6F61',
+      'gradient-1': '#FF9A8B',
+      'gradient-2': '#FF6F61',
+      'gradient-3': '#FFECD2',
+      'gradient-4': '#FCB69F',
+    },
+  },
+  aurora: {
+    colors: {
+      primary: '#7B2CBF',
+      'gradient-1': '#9D4EDD',
+      'gradient-2': '#5A189A',
+      'gradient-3': '#C77DFF',
+      'gradient-4': '#E0AAFF',
+    },
+  },
+  arctic: {
+    colors: {
+      primary: '#48CAE4',
+      'gradient-1': '#CAF0F8',
+      'gradient-2': '#48CAE4',
+      'gradient-3': '#ADE8F4',
+      'gradient-4': '#00B4D8',
+    },
+  },
+  ember: {
+    colors: {
+      primary: '#DC2F02',
+      'gradient-1': '#E85D04',
+      'gradient-2': '#DC2F02',
+      'gradient-3': '#FFBA08',
+      'gradient-4': '#FAA307',
+    },
+  },
 };
 
 exports.FONT_THEMES = {
