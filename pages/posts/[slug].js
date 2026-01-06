@@ -6,29 +6,12 @@ import {
   getPostFilePaths,
 } from '../../utils/mdx-utils';
 
-import { MDXRemote } from 'next-mdx-remote';
-import Head from 'next/head';
 import Link from 'next/link';
 import ArrowIcon from '../../components/ArrowIcon';
-import CustomImage from '../../components/CustomImage';
-import CustomLink from '../../components/CustomLink';
 import Footer from '../../components/Footer';
 import Header from '../../components/Header';
 import Layout, { GradientBackground } from '../../components/Layout';
 import SEO from '../../components/SEO';
-
-// Custom components/renderers to pass to MDX.
-// Since the MDX files aren't loaded by webpack, they have no knowledge of how
-// to handle import statements. Instead, you must include components in scope
-// here.
-const components = {
-  a: CustomLink,
-  // It also works with dynamically-imported components, which is especially
-  // useful for conditionally loading components for certain routes.
-  // See the notes in README.md for more details.
-  Head,
-  img: CustomImage,
-};
 
 export default function PostPage({
   source,
@@ -53,20 +36,7 @@ export default function PostPage({
           >
             {frontMatter.title}
           </h1>
-          {frontMatter.description && (
-            <p className="mb-4 text-xl" data-sb-field-path="description">
-              {frontMatter.description}
-            </p>
-          )}
         </header>
-        <main>
-          <article
-            className="prose dark:prose-invert"
-            data-sb-field-path="markdown_content"
-          >
-            <MDXRemote {...source} components={components} />
-          </article>
-        </main>
         <div className="grid mt-12 md:grid-cols-2 lg:-mx-24">
           {prevPost && (
             <Link
